@@ -58,13 +58,13 @@ async function load() {
 yesButtonElement.addEventListener("click", function () {
   const yesTextContent = "恭喜获得一张神秘稿件^_^";
   const yesImageSrc = `${hash}/${-1}${imageType}`;
-  const newImageSrc = `${hash}/{-2}${imageType}`;
+  const newImageSrc = `${hash}/${-2}${imageType}`;
 
   document.body.innerHTML = `<div class="yes-screen">
     <h1 class="yes-text">${yesTextContent}</h1>
     <div style="display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap;">
-      < img src="${yesImageSrc}" alt="拥抱" class="yes-image" style="max-width:45%; height:auto;">
-      < img src="${newImageSrc}" alt="惊喜" class="yes-image" style="max-width:45%; height:auto;">
+      <img src="${yesImageSrc}" alt="拥抱" class="yes-image" style="max-width:45%; height:auto;">
+      <img src="${newImageSrc}" alt="惊喜" class="yes-image" style="max-width:45%; height:auto;">
     </div>
   </div>`;
   document.body.style.overflow = "hidden";
