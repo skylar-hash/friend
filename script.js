@@ -60,14 +60,14 @@ async function load() {
 
             // 替换页面内容为表白成功页面
             document.body.innerHTML = `
-  <div class="yes-screen">
-    <h1 class="yes-text">${yesTextContent}</h1>
-    <div style="display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap;">
-      < img src="${yesImageSrc}" alt="拥抱" class="yes-image" style="max-width:45%; height:auto;">
-      < img src="${newImageSrc}" alt="惊喜" class="yes-image" style="max-width:45%; height:auto;">
-    </div>
-  </div>
-`;
+            <div class="yes-screen">
+              <h1 class="yes-text">${yesTextContent}</h1>
+            <div style="display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap;">
+            < img src="${yesImageSrc}" alt="拥抱" class="yes-image" style="max-width:45%; height:auto;">
+            < img src="${newImageSrc}" alt="惊喜" class="yes-image" style="max-width:45%; height:auto;">
+              </div>
+              </div>
+            `;
             document.body.style.overflow = "hidden"; // 禁止滚动
         });
     
