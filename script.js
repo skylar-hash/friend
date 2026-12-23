@@ -54,6 +54,7 @@ async function load() {
     
         // Yes 按钮点击事件
         // Yes 按钮点击事件
+// Yes 按钮点击事件
 yesButtonElement.addEventListener("click", function () {
   const yesTextContent = "恭喜获得一张神秘稿件^_^";
   const yesImageSrc = `${hash}/${-1}${imageType}`;
