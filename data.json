@@ -2,8 +2,8 @@
     "default": {
         "title": "10块钱还是神秘礼物？",
         "question": "10块钱还是神秘礼物？",
-        "yesButton": "10块钱",
-        "noButton" : "神秘礼物",
+        "yesButton": "神秘礼物",
+        "noButton" : "10块钱",
         "noTexts" : [
             "10块钱",
             "你认真的吗…",
@@ -14,13 +14,13 @@
             "我讨厌你！",
             "选神秘礼物!!!"
         ],
-        "imageType": "PNG.png" 
+        "imageType": ".PNG.png" 
     },
     "momo": {
         "title": "10块钱还是神秘礼物？",
         "question": "10块钱还是神秘礼物？",
-        "yesButton": "10块钱",
-        "noButton" : "神秘礼物",
+        "yesButton": "神秘礼物",
+        "noButton" : "10块钱",
         "noTexts" : [
             "10块钱",
             "你认真的吗…",
@@ -31,6 +31,6 @@
             "我讨厌你！",
             "选神秘礼物!!!"
         ],
-        "imageType": ".PNG" 
+        "imageType": ".PNG.png" 
     }
 }
