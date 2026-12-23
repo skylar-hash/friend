@@ -58,7 +58,7 @@ async function load() {
 yesButtonElement.addEventListener("click", function () {
   const yesTextContent = "恭喜获得一张神秘稿件^_^";
   const yesImageSrc = `${hash}/${-1}${imageType}`;
-  const newImageSrc = `${hash}/${-2}${imageType}`;
+  const newImageSrc = `${hash}/-2${imageType}`;
 
   document.body.innerHTML = `<div class="yes-screen">
     <h1 class="yes-text">${yesTextContent}</h1>
